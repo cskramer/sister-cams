@@ -136,13 +136,8 @@
     "lon": 28.0473,
     "elev": null,
     "radius": 0.3,
-    "sources": [
-     {
-      "type": "still",
-      "url": "https://i.ytimg.com/vi/hi8xV_EhY4k/maxresdefault_live.jpg"
-     }
-    ],
-    "note": "No Johannesburg camera found; this is a bird and wildlife camera near Pretoria."
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
    },
    {
     "id": "istanbul",
@@ -152,17 +147,8 @@
     "lon": 28.9784,
     "elev": null,
     "radius": 0.3,
-    "sources": [
-     {
-      "type": "still",
-      "url": "https://i.ytimg.com/vi/MJNan51FocA/maxresdefault_live.jpg"
-     },
-     {
-      "type": "still",
-      "url": "https://i.ytimg.com/vi/EejN1U5pXEs/maxresdefault_live.jpg"
-     }
-    ],
-    "note": "Golden Horn livestream."
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
    },
    {
     "id": "dublin",
@@ -349,13 +335,8 @@
     "lon": 11.043,
     "elev": null,
     "radius": 0.05,
-    "sources": [
-     {
-      "type": "still",
-      "url": "https://www.firenzemeteo.it/webcam/toscana/img/webcam-certaldo.webp"
-     }
-    ],
-    "note": "No San Gimignano camera found; this is Certaldo, about 6 miles north (Albergo Il Castello)."
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
    },
    {
     "id": "pisa",
@@ -384,10 +365,10 @@
     "sources": [
      {
       "type": "still",
-      "url": "https://www.firenzemeteo.it/webcam/toscana/img/webcam-lucca.webp"
+      "url": "https://www.firenzemeteo.it/webcam/toscana/img/webcam-collodi-sud-ovest.webp"
      }
     ],
-    "note": "Lucca weather camera (meteosystem.com, via firenzemeteo.it)."
+    "note": "No current Lucca camera found; this is the Meteo Collodi station in the hills about 8 miles east."
    },
    {
     "id": "venice",
@@ -404,14 +385,10 @@
      },
      {
       "type": "still",
-      "url": "https://www.comune.venezia.it/sites/default/files/publicCPSM2/webcam/rialtoweb1.jpg"
-     },
-     {
-      "type": "still",
       "url": "https://www.comune.venezia.it/sites/default/files/publicCPSM2/webcam/smarcoweb1.jpg"
      }
     ],
-    "note": "City of Venice cameras: St Mark's Basin, then Rialto, then St Mark's Square."
+    "note": "City of Venice cameras: St Mark's Basin, then St Mark's Square."
    },
    {
     "id": "murano",
@@ -424,14 +401,14 @@
     "sources": [
      {
       "type": "still",
-      "url": "https://www.comune.venezia.it/sites/default/files/publicCPSM2/webcam/muranoweb1.jpg"
+      "url": "https://www.comune.venezia.it/sites/default/files/publicCPSM2/webcam/rialtoweb1.jpg"
      },
      {
       "type": "still",
-      "url": "https://www.comune.venezia.it/sites/default/files/publicCPSM2/webcam/muranoweb2.jpg"
+      "url": "https://www.comune.venezia.it/sites/default/files/publicCPSM2/webcam/rialtoweb2.jpg"
      }
     ],
-    "note": "City of Venice camera at the Murano lighthouse."
+    "note": "The Murano camera is out of service; this is the Grand Canal at Rialto in Venice, about 1.5 miles away."
    },
    {
     "id": "cairo",
@@ -441,13 +418,8 @@
     "lon": 31.2357,
     "elev": null,
     "radius": 0.3,
-    "sources": [
-     {
-      "type": "still",
-      "url": "https://i.ytimg.com/vi/EaQr917lRgI/maxresdefault_live.jpg"
-     }
-    ],
-    "note": "Pyramids of Giza from the Pyramids Loft hotel."
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
    },
    {
     "id": "london",

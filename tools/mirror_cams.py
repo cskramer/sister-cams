@@ -139,10 +139,12 @@ def main(cfg_path, out_dir):
     for group, places in cfg["groups"].items():
         for p in places:
             pid, srcs = p["id"], p.get("sources", [])
-            if not srcs:
+            jpg_path = os.path.join(out_dir, pid + ".jpg")
+            if not srcs:                               # camera was taken off the list: drop its old picture too
+                if os.path.exists(jpg_path):
+                    os.remove(jpg_path)
                 continue
             total += 1
-            jpg_path = os.path.join(out_dir, pid + ".jpg")
             errors, used = [], None
             for i, src in enumerate(srcs):
                 t = src.get("type", "still")
