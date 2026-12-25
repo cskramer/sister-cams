@@ -24,6 +24,8 @@ jobs:
     steps:
       - run: echo "START=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
+        with:
+          ref: main             # always use main's camera list, whatever the default branch is
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
