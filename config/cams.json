@@ -66,10 +66,6 @@
      {
       "type": "still",
       "url": "https://g0.ipcamlive.com/player/snapshot.php?alias=590be9b428cf0"
-     },
-     {
-      "type": "still",
-      "url": "https://www.vision-environnement.com/live/image/webcam/longview.JPG"
      }
     ],
     "note": "Lake Cherokee, just south of Longview."
@@ -87,10 +83,6 @@
       "type": "page",
       "url": "https://txst.yuja.com/LiveStream/I/909/810094888?iframe=1&ajax=1",
       "wait": 15
-     },
-     {
-      "type": "still",
-      "url": "https://www.vision-environnement.com/live/image/webcam/san-marcos.JPG"
      }
     ],
     "note": "Texas State University campus livestream."
@@ -144,8 +136,13 @@
     "lon": 28.0473,
     "elev": null,
     "radius": 0.3,
-    "sources": [],
-    "note": "No live camera found that may be mirrored automatically."
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://i.ytimg.com/vi/hi8xV_EhY4k/maxresdefault_live.jpg"
+     }
+    ],
+    "note": "No Johannesburg camera found; this is a bird and wildlife camera near Pretoria."
    },
    {
     "id": "istanbul",
@@ -155,8 +152,17 @@
     "lon": 28.9784,
     "elev": null,
     "radius": 0.3,
-    "sources": [],
-    "note": "No live camera found that may be mirrored automatically."
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://i.ytimg.com/vi/MJNan51FocA/maxresdefault_live.jpg"
+     },
+     {
+      "type": "still",
+      "url": "https://i.ytimg.com/vi/EejN1U5pXEs/maxresdefault_live.jpg"
+     }
+    ],
+    "note": "Golden Horn livestream."
    },
    {
     "id": "dublin",
@@ -260,8 +266,13 @@
     "lon": 14.689,
     "elev": null,
     "radius": 0.3,
-    "sources": [],
-    "note": "No live camera found that may be mirrored automatically."
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://phenocam.nau.edu/data/latest/congoflux.jpg"
+     }
+    ],
+    "note": "No Mbomo camera found; this is the rainforest canopy at Yangambi, DR Congo. PhenoCam Network, CC BY 4.0."
    },
    {
     "id": "rome",
@@ -338,8 +349,13 @@
     "lon": 11.043,
     "elev": null,
     "radius": 0.05,
-    "sources": [],
-    "note": "No live camera found that may be mirrored automatically."
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://www.firenzemeteo.it/webcam/toscana/img/webcam-certaldo.webp"
+     }
+    ],
+    "note": "No San Gimignano camera found; this is Certaldo, about 6 miles north (Albergo Il Castello)."
    },
    {
     "id": "pisa",
@@ -365,8 +381,13 @@
     "lon": 10.5027,
     "elev": null,
     "radius": 0.05,
-    "sources": [],
-    "note": "No live camera found that may be mirrored automatically."
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://www.firenzemeteo.it/webcam/toscana/img/webcam-lucca.webp"
+     }
+    ],
+    "note": "Lucca weather camera (meteosystem.com, via firenzemeteo.it)."
    },
    {
     "id": "venice",
@@ -379,11 +400,18 @@
     "sources": [
      {
       "type": "still",
-      "url": "https://www2.comune.venezia.it/webcamrialto/imgbridge2_00001.jpg",
-      "unverified": true
+      "url": "https://www.comune.venezia.it/sites/default/files/publicCPSM2/webcam/saluteweb1.jpg"
+     },
+     {
+      "type": "still",
+      "url": "https://www.comune.venezia.it/sites/default/files/publicCPSM2/webcam/rialtoweb1.jpg"
+     },
+     {
+      "type": "still",
+      "url": "https://www.comune.venezia.it/sites/default/files/publicCPSM2/webcam/smarcoweb1.jpg"
      }
     ],
-    "note": "City of Venice camera at Rialto; its server was down on 2026-12-25."
+    "note": "City of Venice cameras: St Mark's Basin, then Rialto, then St Mark's Square."
    },
    {
     "id": "murano",
@@ -393,8 +421,17 @@
     "lon": 12.352,
     "elev": null,
     "radius": 0.012,
-    "sources": [],
-    "note": "No live camera found that may be mirrored automatically."
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://www.comune.venezia.it/sites/default/files/publicCPSM2/webcam/muranoweb1.jpg"
+     },
+     {
+      "type": "still",
+      "url": "https://www.comune.venezia.it/sites/default/files/publicCPSM2/webcam/muranoweb2.jpg"
+     }
+    ],
+    "note": "City of Venice camera at the Murano lighthouse."
    },
    {
     "id": "cairo",
@@ -404,8 +441,13 @@
     "lon": 31.2357,
     "elev": null,
     "radius": 0.3,
-    "sources": [],
-    "note": "No live camera found that may be mirrored automatically."
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://i.ytimg.com/vi/EaQr917lRgI/maxresdefault_live.jpg"
+     }
+    ],
+    "note": "Pyramids of Giza from the Pyramids Loft hotel."
    },
    {
     "id": "london",
