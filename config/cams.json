@@ -115,10 +115,6 @@
     "radius": 0.15,
     "sources": [
      {
-      "type": "still",
-      "url": "https://i.ytimg.com/vi/PgGVlY_U2DA/maxresdefault_live.jpg"
-     },
-     {
       "type": "page",
       "url": "https://cams.landarivertrips.com:8888/LandaRiverTripsCam1/",
       "wait": 10
