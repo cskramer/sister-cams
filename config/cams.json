@@ -1,0 +1,557 @@
+{
+ "version": 1,
+ "about": "Single source of truth for place lists and camera feeds. Devices read this file; tools/mirror_cams.py turns each place's sources into one baseline 800x480-class JPEG on the 'cams' branch. Sources are tried in order, first success wins. Types: still (direct image: jpg/png/webp), hls (.m3u8 or other ffmpeg-readable video URL), youtube (watch/live URL, needs yt-dlp). Optional per source: referer. Optional per place: note, radius (degrees ~111 km, how close a searched city must be to use this camera). Also txdot (Texas DOT traffic camera).",
+ "groups": {
+  "fam": [
+   {
+    "id": "colorado-springs",
+    "name": "Colorado Springs",
+    "country": "USA",
+    "lat": 38.8339,
+    "lon": -104.8214,
+    "elev": null,
+    "radius": 0.3,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://mediaassets.koaa.com/weatherimages/COS_STUDIO_KOAA_DIRECT_FEED.jpg"
+     }
+    ]
+   },
+   {
+    "id": "pikes-peak",
+    "name": "Pikes Peak",
+    "country": "USA",
+    "lat": 38.8405,
+    "lon": -105.0443,
+    "elev": 4302,
+    "radius": 0.05,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://websvc.coloradosprings.gov/ppcam/COGEntry.jpg"
+     }
+    ]
+   },
+   {
+    "id": "san-antonio",
+    "name": "San Antonio",
+    "country": "TX",
+    "lat": 29.55,
+    "lon": -98.66,
+    "elev": null,
+    "radius": 0.3,
+    "sources": [
+     {
+      "type": "hls",
+      "url": "https://www.watchthealamo.com/axis-cgi/mjpg/video.cgi?resolution=1280x720&fps=5"
+     },
+     {
+      "type": "txdot",
+      "district": "SAT",
+      "camera": "LP 1604 at Bandera"
+     }
+    ],
+    "note": "The Alamo (downtown); the Loop 1604 at Bandera traffic camera is the fallback."
+   },
+   {
+    "id": "longview",
+    "name": "Longview",
+    "country": "TX",
+    "lat": 32.5007,
+    "lon": -94.7405,
+    "elev": null,
+    "radius": 0.25,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://g0.ipcamlive.com/player/snapshot.php?alias=590be9b428cf0"
+     },
+     {
+      "type": "still",
+      "url": "https://www.vision-environnement.com/live/image/webcam/longview.JPG"
+     }
+    ],
+    "note": "Lake Cherokee, just south of Longview."
+   },
+   {
+    "id": "san-marcos",
+    "name": "San Marcos",
+    "country": "TX",
+    "lat": 29.8833,
+    "lon": -97.9414,
+    "elev": null,
+    "radius": 0.1,
+    "sources": [
+     {
+      "type": "page",
+      "url": "https://txst.yuja.com/LiveStream/I/909/810094888?iframe=1&ajax=1",
+      "wait": 15
+     },
+     {
+      "type": "still",
+      "url": "https://www.vision-environnement.com/live/image/webcam/san-marcos.JPG"
+     }
+    ],
+    "note": "Texas State University campus livestream."
+   },
+   {
+    "id": "eureka-springs",
+    "name": "Eureka Springs",
+    "country": "AR",
+    "lat": 36.4012,
+    "lon": -93.7379,
+    "elev": null,
+    "radius": 0.2,
+    "sources": [
+     {
+      "type": "page",
+      "url": "https://api.wetmet.net/client-content/PlayerFrame.php?CAMERA=144-14-01",
+      "selector": "video",
+      "wait": 15
+     }
+    ],
+    "note": "KY3 television weather camera."
+   },
+   {
+    "id": "seguin",
+    "name": "Seguin",
+    "country": "TX",
+    "lat": 29.5688,
+    "lon": -97.9647,
+    "elev": null,
+    "radius": 0.15,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://i.ytimg.com/vi/PgGVlY_U2DA/maxresdefault_live.jpg"
+     },
+     {
+      "type": "page",
+      "url": "https://cams.landarivertrips.com:8888/LandaRiverTripsCam1/",
+      "wait": 10
+     }
+    ],
+    "note": "No Seguin camera found; this is the Comal River in New Braunfels, about 15 miles away."
+   }
+  ],
+  "fav": [
+   {
+    "id": "johannesburg",
+    "name": "Johannesburg",
+    "country": "South Africa",
+    "lat": -26.2041,
+    "lon": 28.0473,
+    "elev": null,
+    "radius": 0.3,
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
+   },
+   {
+    "id": "istanbul",
+    "name": "Istanbul",
+    "country": "Turkey",
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "elev": null,
+    "radius": 0.3,
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
+   },
+   {
+    "id": "dublin",
+    "name": "Dublin",
+    "country": "Ireland",
+    "lat": 53.3498,
+    "lon": -6.2603,
+    "elev": null,
+    "radius": 0.2,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://i.ytimg.com/vi/K_ye7QHXosQ/maxresdefault_live.jpg"
+     },
+     {
+      "type": "still",
+      "url": "https://i.ytimg.com/vi/oxx7MqjhOpw/maxresdefault_live.jpg"
+     }
+    ],
+    "note": "Dublin Port cameras on the Liffey, looking to the city and to the bay."
+   },
+   {
+    "id": "blarney",
+    "name": "Blarney",
+    "country": "Ireland",
+    "lat": 51.9333,
+    "lon": -8.5667,
+    "elev": null,
+    "radius": 0.1,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://g0.ipcamlive.com/player/snapshot.php?alias=commodore1"
+     }
+    ],
+    "note": "No Blarney camera found; this is Cobh, on Cork Harbour."
+   },
+   {
+    "id": "doolin",
+    "name": "Doolin",
+    "country": "Ireland",
+    "lat": 53.016,
+    "lon": -9.377,
+    "elev": null,
+    "radius": 0.1,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://g0.ipcamlive.com/player/snapshot.php?alias=5ccb0357657cf"
+     }
+    ],
+    "note": "No Doolin camera found; this is Lahinch beach, the other side of the Cliffs of Moher."
+   },
+   {
+    "id": "waterville",
+    "name": "Waterville",
+    "country": "Ireland",
+    "lat": 51.828,
+    "lon": -10.172,
+    "elev": null,
+    "radius": 0.15,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://lambsheadcam.sccbroadband.ie/image.php"
+     },
+     {
+      "type": "still",
+      "url": "https://skelligscam.sccbroadband.ie/image.php"
+     }
+    ],
+    "note": "Lamb's Head on the Ring of Kerry, then the Skellig Islands camera."
+   },
+   {
+    "id": "addis-ababa",
+    "name": "Addis Ababa",
+    "country": "Ethiopia",
+    "lat": 9.03,
+    "lon": 38.74,
+    "elev": null,
+    "radius": 0.3,
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
+   },
+   {
+    "id": "brazzaville",
+    "name": "Brazzaville",
+    "country": "Congo",
+    "lat": -4.2634,
+    "lon": 15.2429,
+    "elev": null,
+    "radius": 0.2,
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
+   },
+   {
+    "id": "mbomo",
+    "name": "Mbomo",
+    "country": "Congo",
+    "lat": 0.4236,
+    "lon": 14.689,
+    "elev": null,
+    "radius": 0.3,
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
+   },
+   {
+    "id": "rome",
+    "name": "Rome",
+    "country": "Italy",
+    "lat": 41.8902,
+    "lon": 12.4922,
+    "elev": null,
+    "radius": 0.15,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://www.barcello.it/images/meteo/axis.jpg"
+     }
+    ],
+    "note": "Rooftop view north over the city."
+   },
+   {
+    "id": "vatican",
+    "name": "Vatican",
+    "country": "Vatican City",
+    "lat": 41.9022,
+    "lon": 12.4539,
+    "elev": null,
+    "radius": 0.015,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://i.ytimg.com/vi/r6_6NNEwFgg/maxresdefault_live.jpg"
+     }
+    ],
+    "note": "St Peter's Square, Vatican Media."
+   },
+   {
+    "id": "florence",
+    "name": "Florence",
+    "country": "Italy",
+    "lat": 43.7696,
+    "lon": 11.2558,
+    "elev": null,
+    "radius": 0.1,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://www.firenzemeteo.it/webcam/toscana/img/webcam-firenze-santa-croce.webp"
+     },
+     {
+      "type": "still",
+      "url": "https://g0.ipcamlive.com/player/snapshot.php?alias=campanoramicaagape"
+     }
+    ],
+    "note": "Hotel David view to the Duomo; then the hills at Arcetri."
+   },
+   {
+    "id": "siena",
+    "name": "Siena",
+    "country": "Italy",
+    "lat": 43.3188,
+    "lon": 11.3308,
+    "elev": null,
+    "radius": 0.1,
+    "sources": [
+     {
+      "type": "still",
+      "url": "http://meteopalio.altervista.org/sienanord.jpg"
+     }
+    ]
+   },
+   {
+    "id": "san-gimignano",
+    "name": "San Gimignano",
+    "country": "Italy",
+    "lat": 43.4677,
+    "lon": 11.043,
+    "elev": null,
+    "radius": 0.05,
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
+   },
+   {
+    "id": "pisa",
+    "name": "Pisa",
+    "country": "Italy",
+    "lat": 43.7228,
+    "lon": 10.4017,
+    "elev": null,
+    "radius": 0.1,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://www.firenzemeteo.it/webcam/toscana/img/webcam-pisa-nord.webp"
+     }
+    ],
+    "note": "Meteo I Passi weather station, north side of the city."
+   },
+   {
+    "id": "lucca",
+    "name": "Lucca",
+    "country": "Italy",
+    "lat": 43.8429,
+    "lon": 10.5027,
+    "elev": null,
+    "radius": 0.05,
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
+   },
+   {
+    "id": "venice",
+    "name": "Venice",
+    "country": "Italy",
+    "lat": 45.434,
+    "lon": 12.3388,
+    "elev": null,
+    "radius": 0.05,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://www2.comune.venezia.it/webcamrialto/imgbridge2_00001.jpg",
+      "unverified": true
+     }
+    ],
+    "note": "City of Venice camera at Rialto; its server was down on 2026-12-25."
+   },
+   {
+    "id": "murano",
+    "name": "Murano",
+    "country": "Italy",
+    "lat": 45.458,
+    "lon": 12.352,
+    "elev": null,
+    "radius": 0.012,
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
+   },
+   {
+    "id": "cairo",
+    "name": "Cairo",
+    "country": "Egypt",
+    "lat": 30.0444,
+    "lon": 31.2357,
+    "elev": null,
+    "radius": 0.3,
+    "sources": [],
+    "note": "No live camera found that may be mirrored automatically."
+   },
+   {
+    "id": "london",
+    "name": "London",
+    "country": "England",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "elev": null,
+    "radius": 0.2,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.06549.jpg"
+     },
+     {
+      "type": "still",
+      "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.06502.jpg"
+     }
+    ],
+    "note": "Transport for London open data: Albert Bridge, then Trafalgar Square. Powered by TfL Open Data."
+   },
+   {
+    "id": "hampshire",
+    "name": "Hampshire",
+    "country": "England",
+    "lat": 50.7585,
+    "lon": -1.542,
+    "elev": null,
+    "radius": 0.3,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://g0.ipcamlive.com/player/snapshot.php?alias=lyhentrance"
+     },
+     {
+      "type": "still",
+      "url": "https://g0.ipcamlive.com/player/snapshot.php?alias=hqriver1"
+     }
+    ],
+    "note": "Lymington harbour, on the edge of the New Forest."
+   },
+   {
+    "id": "paris",
+    "name": "Paris",
+    "country": "France",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "elev": null,
+    "radius": 0.2,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://i.ytimg.com/vi/YkKGantlWH0/maxresdefault_live.jpg"
+     },
+     {
+      "type": "still",
+      "url": "https://i.ytimg.com/vi/QI-PPEW2Bgc/maxresdefault_live.jpg"
+     }
+    ],
+    "note": "Eiffel Tower."
+   }
+  ],
+  "ski": [
+   {
+    "id": "monarch",
+    "name": "Monarch",
+    "country": "CO",
+    "lat": 38.5122,
+    "lon": -106.3322,
+    "elev": 3300,
+    "radius": 0.05,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://streamer5.brownrice.com/cam-images/skimonarchsundeck.jpg",
+      "insecure": true
+     }
+    ]
+   },
+   {
+    "id": "breckenridge",
+    "name": "Breckenridge",
+    "country": "CO",
+    "lat": 39.4817,
+    "lon": -106.0384,
+    "elev": 3000,
+    "radius": 0.05,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://live9.brownrice.com/cam-images/breckenridge9.jpg"
+     }
+    ]
+   },
+   {
+    "id": "keystone",
+    "name": "Keystone",
+    "country": "CO",
+    "lat": 39.6069,
+    "lon": -105.9437,
+    "elev": 2900,
+    "radius": 0.05,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://live9.brownrice.com/cam-images/keystonenorthpeak.jpg"
+     }
+    ]
+   },
+   {
+    "id": "crested-butte",
+    "name": "Crested Butte",
+    "country": "CO",
+    "lat": 38.8991,
+    "lon": -106.9656,
+    "elev": 2800,
+    "radius": 0.03,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://cbtv.tv/anonftp/WEATHER/screenID010.jpg"
+     }
+    ]
+   },
+   {
+    "id": "telluride",
+    "name": "Telluride",
+    "country": "CO",
+    "lat": 37.9306,
+    "lon": -107.8483,
+    "elev": 2900,
+    "radius": 0.03,
+    "sources": [
+     {
+      "type": "still",
+      "url": "https://g1.ipcamlive.com/player/snapshot.php?alias=jointpoint",
+      "unverified": true
+     },
+     {
+      "type": "still",
+      "url": "https://tellurideskiresort.com/wp-content/uploads/tweb/00/top9.jpg"
+     }
+    ],
+    "note": "See Forever cam (ipcamlive alias jointpoint, from tellurideskiresort.com/webcams/see-forever-webcam/); Top of Lift 9 still is the fallback."
+   }
+  ],
+  "other": []
+ }
+}
