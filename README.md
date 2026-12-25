@@ -1,4 +1,4 @@
-# scenic-cams
+# sister-cams
 
 Place list and webcam stills for an ESP32 desk display. Same layout as `weather-cams`: `config/cams.json` on `main` lists the places, and a GitHub Actions job turns each camera into a baseline JPEG on the `cams` branch (`<id>.jpg` plus `status.json`).
 
