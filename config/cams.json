@@ -118,9 +118,19 @@
       "type": "page",
       "url": "https://cams.landarivertrips.com:8888/LandaRiverTripsCam1/",
       "wait": 10
+     },
+     {
+      "type": "page",
+      "url": "http://o7468884.eero.online:10000/fullscreen.htm?line=1&stream=1&vport=2&autoresize=false&keepaspect=true&dewarp=false",
+      "wait": 20
+     },
+     {
+      "type": "txdot",
+      "district": "SAT",
+      "camera": "IH 35 at SH 46 (MM 189)"
      }
     ],
-    "note": "No Seguin camera found; this is the Comal River in New Braunfels, about 15 miles away."
+    "note": "No Seguin camera found; these are in New Braunfels, about 15 miles away: the Comal River, then the Guadalupe River at Gruene (The Casitas at Gruene), then Interstate 35."
    }
   ],
   "fav": [
