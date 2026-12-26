@@ -1,0 +1,211 @@
+{
+ "colorado-springs": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 207928,
+  "last_ok": 1798283887
+ },
+ "pikes-peak": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 180181,
+  "last_ok": 1798283887
+ },
+ "san-antonio": {
+  "ok": true,
+  "source": 0,
+  "type": "hls",
+  "bytes": 171966,
+  "last_ok": 1798283887
+ },
+ "longview": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 192383,
+  "last_ok": 1798283887
+ },
+ "san-marcos": {
+  "ok": true,
+  "source": 0,
+  "type": "page",
+  "bytes": 155355,
+  "last_ok": 1798283887
+ },
+ "eureka-springs": {
+  "ok": true,
+  "source": 0,
+  "type": "page",
+  "bytes": 25794,
+  "last_ok": 1798283887
+ },
+ "seguin": {
+  "ok": true,
+  "source": 1,
+  "type": "page",
+  "bytes": 80294,
+  "last_ok": 1798283887
+ },
+ "istanbul": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 230429,
+  "last_ok": 1798283887
+ },
+ "dublin": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 146224,
+  "last_ok": 1798283887
+ },
+ "blarney": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 166462,
+  "last_ok": 1798283887
+ },
+ "doolin": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 212368,
+  "last_ok": 1798283887
+ },
+ "waterville": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 151921,
+  "last_ok": 1798283887
+ },
+ "mbomo": {
+  "ok": false,
+  "last_ok": 1798226832,
+  "errors": [
+   "source 0 (still): HTTPError: 503 Server Error: Service Unavailable for url: https://phenocam.nau.edu/data/latest/congoflux.jpg"
+  ],
+  "removed_stale": false
+ },
+ "rome": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 83360,
+  "last_ok": 1798283887
+ },
+ "vatican": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 194683,
+  "last_ok": 1798283887
+ },
+ "florence": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 113933,
+  "last_ok": 1798283887
+ },
+ "siena": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 92849,
+  "last_ok": 1798283887
+ },
+ "pisa": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 141655,
+  "last_ok": 1798283887
+ },
+ "lucca": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 139625,
+  "last_ok": 1798283887
+ },
+ "venice": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 87084,
+  "last_ok": 1798283887
+ },
+ "murano": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 123702,
+  "last_ok": 1798283887
+ },
+ "london": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 24942,
+  "last_ok": 1798283887
+ },
+ "hampshire": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 36997,
+  "last_ok": 1798283887
+ },
+ "paris": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 196286,
+  "last_ok": 1798283887
+ },
+ "monarch": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 101029,
+  "last_ok": 1798283887
+ },
+ "breckenridge": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 67280,
+  "last_ok": 1798283887
+ },
+ "keystone": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 34666,
+  "last_ok": 1798283887
+ },
+ "crested-butte": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 41263,
+  "last_ok": 1798283887
+ },
+ "telluride": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 42815,
+  "last_ok": 1798283887
+ },
+ "_run": {
+  "time": 1798283887,
+  "ok": 28,
+  "total": 29
+ }
+}
