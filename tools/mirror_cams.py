@@ -122,7 +122,8 @@ def grab_youtube(src):
 def grab_page(src):
     """Open a web page (e.g. a video player's embed address) in a headless browser and
     screenshot it. For players that only work inside a page. Options: wait (seconds to let
-    the video start, default 10), selector (screenshot just that element, e.g. "video")."""
+    the video start, default 10), selector (screenshot just that element, e.g. "video"),
+    clip ([x, y, width, height] of the 1280x720 page to keep, e.g. without a player's toolbar)."""
     from playwright.sync_api import sync_playwright
     wait = float(src.get("wait", 10))
     with sync_playwright() as pw:
@@ -136,7 +137,10 @@ def grab_page(src):
                 el = page.wait_for_selector(src["selector"], timeout=15000)
                 el.scroll_into_view_if_needed()      # lazy-loaded players start when visible
             page.wait_for_timeout(int(wait * 1000))
-            png = el.screenshot() if el else page.screenshot()
+            clip = src.get("clip")
+            if clip:
+                clip = dict(zip(("x", "y", "width", "height"), clip))
+            png = el.screenshot() if el else page.screenshot(clip=clip)
         finally:
             browser.close()
     return to_jpeg(png)
