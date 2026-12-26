@@ -122,7 +122,7 @@
      {
       "type": "page",
       "url": "http://o7468884.eero.online:10000/fullscreen.htm?line=1&stream=1&vport=2&autoresize=false&keepaspect=true&dewarp=false",
-      "wait": 20,
+      "wait": 45,
       "clip": [
        38,
        42,
