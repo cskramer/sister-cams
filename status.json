@@ -1,0 +1,213 @@
+{
+ "colorado-springs": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 162225,
+  "last_ok": 1798892304
+ },
+ "pikes-peak": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 292159,
+  "last_ok": 1798892304
+ },
+ "san-antonio": {
+  "ok": true,
+  "source": 0,
+  "type": "hls",
+  "bytes": 172736,
+  "last_ok": 1798892304
+ },
+ "longview": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 192452,
+  "last_ok": 1798892304
+ },
+ "san-marcos": {
+  "ok": false,
+  "last_ok": 1798794393,
+  "errors": [
+   "source 0 (page): ValueError: picture is blank (97% one color)"
+  ],
+  "removed_stale": true
+ },
+ "eureka-springs": {
+  "ok": true,
+  "source": 0,
+  "type": "page",
+  "bytes": 26003,
+  "last_ok": 1798892304
+ },
+ "seguin": {
+  "ok": true,
+  "source": 0,
+  "type": "page",
+  "bytes": 117685,
+  "last_ok": 1798892304
+ },
+ "istanbul": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 232368,
+  "last_ok": 1798892304
+ },
+ "dublin": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 205078,
+  "last_ok": 1798892304
+ },
+ "blarney": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 165578,
+  "last_ok": 1798892304
+ },
+ "doolin": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 198595,
+  "last_ok": 1798892304
+ },
+ "waterville": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 270028,
+  "last_ok": 1798892304
+ },
+ "mbomo": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 394775,
+  "last_ok": 1798892304
+ },
+ "rome": {
+  "ok": false,
+  "last_ok": 1798891970,
+  "errors": [
+   "source 0 (still): UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f051588e980>"
+  ],
+  "removed_stale": false
+ },
+ "vatican": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 168416,
+  "last_ok": 1798892304
+ },
+ "florence": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 102092,
+  "last_ok": 1798892304
+ },
+ "siena": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 163227,
+  "last_ok": 1798892304
+ },
+ "pisa": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 136984,
+  "last_ok": 1798892304
+ },
+ "lucca": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 143268,
+  "last_ok": 1798892304
+ },
+ "venice": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 63940,
+  "last_ok": 1798892304
+ },
+ "murano": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 111228,
+  "last_ok": 1798892304
+ },
+ "london": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 20606,
+  "last_ok": 1798892304
+ },
+ "hampshire": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 60662,
+  "last_ok": 1798892304
+ },
+ "paris": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 189367,
+  "last_ok": 1798892304
+ },
+ "monarch": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 74757,
+  "last_ok": 1798892304
+ },
+ "breckenridge": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 40205,
+  "last_ok": 1798892304
+ },
+ "keystone": {
+  "ok": true,
+  "source": 0,
+  "type": "still",
+  "bytes": 89470,
+  "last_ok": 1798892304
+ },
+ "crested-butte": {
+  "ok": false,
+  "last_ok": 1798891970,
+  "errors": [
+   "source 0 (still): UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f0515603bf0>"
+  ],
+  "removed_stale": false
+ },
+ "telluride": {
+  "ok": true,
+  "source": 1,
+  "type": "still",
+  "bytes": 89159,
+  "last_ok": 1798892304
+ },
+ "_run": {
+  "time": 1798892304,
+  "ok": 26,
+  "total": 29
+ }
+}
